@@ -1,0 +1,12 @@
+.git
+.vscode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+.idea/
+*.egg-info/
+.DS_Store
